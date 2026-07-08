@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "mx.utng.smarthealthmonitor.tv-debug-38:/layout_activity_main.xml.flat",
+        "source": "mx.utng.smarthealthmonitor.tv-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "mx.utng.smarthealthmonitor.tv-debug-38:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "mx.utng.smarthealthmonitor.tv-main-40:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "mx.utng.smarthealthmonitor.tv-debug-38:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "mx.utng.smarthealthmonitor.tv-main-40:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "mx.utng.smarthealthmonitor.tv-debug-38:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "mx.utng.smarthealthmonitor.tv-main-40:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "mx.utng.smarthealthmonitor.tv-debug-38:/drawable_banner_tv.xml.flat",
+        "source": "mx.utng.smarthealthmonitor.tv-main-40:/drawable/banner_tv.xml"
+    },
+    {
+        "merged": "mx.utng.smarthealthmonitor.tv-debug-38:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "mx.utng.smarthealthmonitor.tv-main-40:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "mx.utng.smarthealthmonitor.tv-debug-38:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "mx.utng.smarthealthmonitor.tv-main-40:/mipmap-mdpi/ic_launcher.webp"
+    }
+]

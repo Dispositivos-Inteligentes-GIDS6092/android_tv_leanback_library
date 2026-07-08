@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "mx.utng.smarthealthmonitor.tv-mergeDebugResources-36:/values-land/values-land.xml",
+            "outputFile": "mx.utng.smarthealthmonitor.tv-mergeDebugResources-43:/values-land/values-land.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\7301e84d23fee1b0a4e91471548507c7\\transformed\\appcompat-1.0.0\\res\\values-land\\values-land.xml",
+                    "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\ac2e0892c38bb41f806e303b86b08e4e\\transformed\\appcompat-1.1.0\\res\\values-land\\values-land.xml",
                     "from": {
                         "startLines": "2,3,4",
                         "startColumns": "4,4,4",

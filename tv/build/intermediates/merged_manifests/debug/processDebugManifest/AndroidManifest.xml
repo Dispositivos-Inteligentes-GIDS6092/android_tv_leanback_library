@@ -18,6 +18,8 @@
         android:name="android.hardware.touchscreen"
         android:required="false" />
 
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
     <permission
         android:name="mx.utng.smarthealthmonitor.tv.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
         android:protectionLevel="signature" />
@@ -34,6 +36,7 @@
         android:icon="@mipmap/ic_launcher"
         android:label="SmartHealth TV"
         android:supportsRtl="true"
+        android:testOnly="true"
         android:theme="@style/Theme.SmartHealthTV" >
         <activity
             android:name="mx.utng.smarthealthmonitor.tv.MainActivity"

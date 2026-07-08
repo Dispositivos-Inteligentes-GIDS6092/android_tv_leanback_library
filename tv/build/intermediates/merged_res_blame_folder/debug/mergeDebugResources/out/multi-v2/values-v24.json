@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "mx.utng.smarthealthmonitor.tv-mergeDebugResources-36:/values-v24/values-v24.xml",
+            "outputFile": "mx.utng.smarthealthmonitor.tv-mergeDebugResources-43:/values-v24/values-v24.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\4808245d4e378e41aaaec939c03ef40b\\transformed\\media-1.0.0\\res\\values-v24\\values-v24.xml",
+                    "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\e60c7ff5164e743857025bc4252d15d2\\transformed\\media-1.7.0\\res\\values-v24\\values-v24.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",
@@ -21,7 +21,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\7301e84d23fee1b0a4e91471548507c7\\transformed\\appcompat-1.0.0\\res\\values-v24\\values-v24.xml",
+                    "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\ac2e0892c38bb41f806e303b86b08e4e\\transformed\\appcompat-1.1.0\\res\\values-v24\\values-v24.xml",
                     "from": {
                         "startLines": "2,3",
                         "startColumns": "4,4",

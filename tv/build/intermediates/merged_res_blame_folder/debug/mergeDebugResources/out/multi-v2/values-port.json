@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "mx.utng.smarthealthmonitor.tv-mergeDebugResources-36:/values-port/values-port.xml",
+            "outputFile": "mx.utng.smarthealthmonitor.tv-mergeDebugResources-43:/values-port/values-port.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\7301e84d23fee1b0a4e91471548507c7\\transformed\\appcompat-1.0.0\\res\\values-port\\values-port.xml",
+                    "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\ac2e0892c38bb41f806e303b86b08e4e\\transformed\\appcompat-1.1.0\\res\\values-port\\values-port.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

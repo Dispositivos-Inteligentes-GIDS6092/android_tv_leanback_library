@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "mx.utng.smarthealthmonitor.tv-mergeDebugResources-36:/values-v28/values-v28.xml",
+            "outputFile": "mx.utng.smarthealthmonitor.tv-mergeDebugResources-43:/values-v28/values-v28.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\7301e84d23fee1b0a4e91471548507c7\\transformed\\appcompat-1.0.0\\res\\values-v28\\values-v28.xml",
+                    "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\ac2e0892c38bb41f806e303b86b08e4e\\transformed\\appcompat-1.1.0\\res\\values-v28\\values-v28.xml",
                     "from": {
                         "startLines": "2,3,4,8",
                         "startColumns": "4,4,4,4",
@@ -14,12 +14,31 @@
                         "endOffsets": "125,212,442,684"
                     },
                     "to": {
-                        "startLines": "2,3,4,8",
+                        "startLines": "5,6,7,11",
                         "startColumns": "4,4,4,4",
-                        "startOffsets": "55,130,217,397",
-                        "endLines": "2,3,7,11",
+                        "startOffsets": "263,338,425,605",
+                        "endLines": "5,6,10,14",
                         "endColumns": "74,86,12,12",
-                        "endOffsets": "125,212,392,584"
+                        "endOffsets": "333,420,600,792"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\87e7e6867ced5f7c67adbab2256506d2\\transformed\\leanback-preference-1.2.0-alpha04\\res\\values-v28\\values-v28.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,122,190,263",
+                        "endLines": "2,3,4,77",
+                        "endColumns": "66,67,72,12",
+                        "endOffsets": "117,185,258,2949"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,15",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,122,190,797",
+                        "endLines": "2,3,4,87",
+                        "endColumns": "66,67,72,12",
+                        "endOffsets": "117,185,258,3483"
                     }
                 }
             ]

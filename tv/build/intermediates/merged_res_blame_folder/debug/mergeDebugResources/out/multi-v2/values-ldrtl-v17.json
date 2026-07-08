@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "mx.utng.smarthealthmonitor.tv-mergeDebugResources-36:/values-ldrtl-v17/values-ldrtl-v17.xml",
+            "outputFile": "mx.utng.smarthealthmonitor.tv-mergeDebugResources-43:/values-ldrtl-v17/values-ldrtl-v17.xml",
             "map": [
                 {
                     "source": "C:\\Users\\Diego\\.gradle\\caches\\9.4.1\\transforms\\b88226384c36936bb9f57b8e41d830e8\\transformed\\leanback-1.2.0-alpha04\\res\\values-ldrtl-v17\\values-ldrtl-v17.xml",

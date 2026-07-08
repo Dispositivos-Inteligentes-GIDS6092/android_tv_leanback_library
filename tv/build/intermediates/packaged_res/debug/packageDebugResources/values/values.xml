@@ -3,7 +3,9 @@
     <color name="sh_amber">#D4860A</color>
     <color name="sh_dark">#0D1117</color>
     <color name="sh_error">#B3261E</color>
+    <color name="sh_error_dark">#5C1A1A</color>
     <color name="sh_primary">#1B4F8A</color>
+    <color name="sh_success">#43A047</color>
     <color name="white">#FFFFFF</color>
     <style name="Theme.SmartHealthTV" parent="Theme.Leanback">
         <item name="colorPrimary">@color/sh_primary</item>
